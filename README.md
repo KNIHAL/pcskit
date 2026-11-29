@@ -112,6 +112,17 @@ cd your-repo
 pcs init
 ```
 
+Prefer a package manager? Homebrew (macOS/Linux) and Scoop (Windows) are also available. Both install the same npm package:
+
+```
+# Homebrew
+brew install KNIHAL/pcskit/pcskit
+
+# Scoop
+scoop bucket add pcskit https://github.com/KNIHAL/scoop-pcskit
+scoop install pcskit
+```
+
 Connect the agents you use. One command each, and `--remove` undoes it:
 
 ```
